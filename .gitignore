@@ -1,0 +1,20 @@
+# Ignore the raw source data files
+churn_labels.csv
+customers.csv
+intervention_history.csv
+orders.csv
+rfm_modeling_snapshot.csv
+support_tickets.csv
+web_events_snapshot.csv
+
+# Force Git to track our required model outputs
+!model.pkl
+!metrics.json
+
+# Ignore assignment briefing PDFs or Markdown manuals
+DATA_DICTIONARY.md
+STUDENT_FACING_PROBLEM_STATEMENT.md
+
+# Ignore local application runtime/editor cache
+.vscode/
+.ipynb_checkpoints/
